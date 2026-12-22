@@ -1,6 +1,10 @@
-# Multimodal Speech Emotion Recognition Using Modality-specific Self-Supervised Frameworks
+# Multimodal Speech Emotion Recognition Using Modality-Specific Self-Supervised Frameworks
 
-Link to article: [here](https://arxiv.org/abs/2312.01568)
+Rutherford Agbeshi Patamia, Paulo E. Santos, Kingsley Nketia Acheampong, Favour Ekong, Kwabena Sarpong, and She Kun
+
+**Published paper:** [IEEE SMC 2023](https://doi.org/10.1109/SMC53992.2023.10394418) · [arXiv preprint](https://arxiv.org/abs/2312.01568)
+
+*2023 IEEE International Conference on Systems, Man, and Cybernetics (SMC)*, pp. 4134–4141 (published online 29 January 2024). [DOI: 10.1109/SMC53992.2023.10394418](https://doi.org/10.1109/SMC53992.2023.10394418)
 
 ## Preparation
 ### Dataset
@@ -40,13 +44,20 @@ The files most pertinent...
 
 ## Reference
 
-Please refer to our article for more details.
+If you use this repository, please cite the [published paper](https://doi.org/10.1109/SMC53992.2023.10394418):
 
-<pre> <p align="justify">@misc{patamia2023multimodal,
-      title={Multimodal Speech Emotion Recognition Using Modality-specific Self-Supervised Frameworks}, 
-      author={Rutherford Agbeshi Patamia and Paulo E. Santos and Kingsley Nketia Acheampong and Favour Ekong and Kwabena Sarpong and She Kun},
-      year={2023}
-} </p> </pre>
+```bibtex
+@inproceedings{patamia2023multimodal,
+  title     = {Multimodal Speech Emotion Recognition Using Modality-Specific Self-Supervised Frameworks},
+  author    = {Rutherford Agbeshi Patamia and Paulo E. Santos and Kingsley Nketia Acheampong and Favour Ekong and Kwabena Sarpong and She Kun},
+  booktitle = {2023 IEEE International Conference on Systems, Man, and Cybernetics (SMC)},
+  year      = {2023},
+  pages     = {4134--4141},
+  publisher = {IEEE},
+  doi       = {10.1109/SMC53992.2023.10394418},
+  url       = {https://doi.org/10.1109/SMC53992.2023.10394418}
+}
+```
 
 
 
